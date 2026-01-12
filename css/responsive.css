@@ -1,0 +1,278 @@
+/* hero-section query */
+
+@media (max-width: 376px) {
+  .hero-section {
+    width: 375px;
+    height: auto;
+  }
+
+  .hero-section .container {
+    width: 342px;
+    height: 670px;
+    padding: 16px 8px;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+        height: 56px;
+
+  }
+
+  nav {
+    display: none;
+  }
+
+.menu-icon{
+  display: flex;
+}
+
+
+  .header-button {
+    display: none;
+  }
+
+  .logo {
+    font-size: 20px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+  }
+
+
+  .menu-icon .line {
+    width: 28px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+  }
+
+  .hero-info {
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .content {
+    width: 100%;
+  }
+
+  .content .welcome {
+    font-size: 14px;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+  }
+
+  .content h1 {
+    font-size: 34px;
+    line-height: 1.15;
+  }
+
+  .content h2 {
+    font-size: 34px;
+    margin-bottom: 16px;
+  }
+
+  .content .disc {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+
+  .hero-buttons {
+    display: flex;
+  }
+
+  .hero-buttons button {
+    padding: 10px 16px;
+    font-size: 14px;
+    border-radius: 12px;
+  }
+}
+
+/* about-section query */
+
+@media (max-width: 376px) {
+  .about-section {
+    width: 375px;
+    height: auto;
+  }
+
+  .about-section .container {
+    width: 342px;
+    height: 1296px;
+    justify-content: space-evenly;
+  }
+
+  .about-card {
+    flex-direction: column;
+    width: 353px;
+    height: 517px;
+  }
+
+  .about-card .img-box {
+    width: 353px;
+    height: 180px;
+    padding: 14px;
+    border-radius: 50px;
+  }
+
+  .about-card .img-box .img {
+    width: 321px;
+    height: 148px;
+    border-radius: 42px;
+  }
+
+  .about-info {
+    width: 342px;
+    height: 297px;
+  }
+
+  .about-info h2 {
+    font-size: 30px;
+  }
+
+  .about-info .first-disc {
+    font-size: 12px;
+  }
+
+  .about-info .sec-disc {
+    font-size: 12px;
+  }
+
+  .about-card.reverse {
+    flex-direction: column;
+  }
+}
+
+/* stats-section query */
+@media (max-width: 376px) {
+  .stats-section {
+    width: 375px;
+    height: 188px;
+  }
+  .stats-section .container {
+    width: 342px;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-section .stats div {
+    font-size: 36px;
+    font-weight: 600;
+  }
+}
+
+
+@media (max-width: 376px) {
+  .room-section {
+    width: 375px;
+    height: 1403px;
+  }
+
+  .room-section .container {
+    width: 342px;
+    height: 1283px;
+  }
+
+  .room-section .container .banner h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #4f4f4f;
+  }
+
+  .rooms-cards {
+    flex-direction: column;
+    justify-content: space-between;
+    width: 342px;
+    height: 1140px;
+  }
+
+  .rooms-cards .card {
+    height: 348px;
+    width: 342px;
+    background-color: white;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 376px) {
+  .service-section {
+    width: 375px;
+    height: 2051px;
+  }
+
+  .service-section .container {
+    width: 342px;
+    height: 1931px;
+  }
+
+    .service-section .container .banner h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #4f4f4f;
+  }
+
+  .services-cards{
+    height: 1788px;
+    width: 342px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media (max-width: 376px) {
+  .testimonial-section {
+    width: 375px;
+    height: 1279px;
+  }
+
+  .testimonial-section .container {
+    width: 342px;
+    height: 1159px;
+  }
+
+    .testimonial-section .container .banner h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #4f4f4f;
+  }
+
+  .testimonial-cards{
+    height: 1016px;
+    width: 342px;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 376px) {
+  footer {
+    width: 375px;
+    height: 693px;
+  }
+
+  footer .container {
+    width: 353px;
+    height: 573px;
+    flex-direction: column;
+  }
+
+  footer .container .links{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  footer .container .contact p{
+    font-size: 14px;
+  }
+
+  footer .link p{
+    font-size: 14px;
+  }
+}
+
+
+
+
